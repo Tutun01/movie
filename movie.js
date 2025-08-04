@@ -29,15 +29,20 @@
     function movieInfo(){
     const type = document.createElement("p");
     type.innerText = `Type: ${data.Type}`;
+    type.classList.add("text-content");
 
     const genre = document.createElement("p");
     genre.innerText = `Genre: ${data.Genre}`;
+    genre.classList.add("text-content");
 
     const actor = document.createElement("p");
     actor.innerText = `Actors: ${data.Actors}`;
+    actor.classList.add("text-content");
 
     const lang = document.createElement("p");
     lang.innerText = `Language: ${data.Language}`;
+    lang.classList.add("text-content");
 
-    movieHolder.append(type, genre, actor, lang);
+
+        movieHolder.append(type, genre, actor, lang);
     }
