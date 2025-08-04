@@ -4,6 +4,10 @@
 
 }
 
+.favorite-movie {
+    margin: 20px;
+}
+
 #banner-container {
     background-image: url("cinema-equipment-table.jpg");
     background-size: cover;
@@ -182,11 +186,11 @@
 
 .dark-mode {
     background-color: #2d2d2d;
-    color: white;
+    color: white ;
 }
 
 .dark-mode h3 {
-    color: #fff;
+    color: #fff !important;
 }
 
 .dark-mode .icon-wrapper .favorite,
@@ -200,4 +204,9 @@
 
 .movie-page {
     margin: 20px;
+}
+
+.dark-mode .movie-card,
+.dark-mode .remove {
+    background-color: #777777 !important;
 }
