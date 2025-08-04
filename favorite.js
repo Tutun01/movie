@@ -10,6 +10,7 @@
 
     function favoriteMovie(movie) {
         const movieHolder = document.createElement("div");
+        movieHolder.classList.add("movie-card");
         const title = document.createElement("h3");
         title.innerText = movie.Title;
 
