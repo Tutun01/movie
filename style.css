@@ -73,6 +73,15 @@
     text-decoration: none !important;
 }
 
+
+#displaySearchMovies a {
+    text-decoration: none;
+}
+
+#displaySearchMovies a * {
+    text-decoration: none;
+}
+
 .icon-wrapper {
     display: flex;
     justify-content: center;
@@ -81,24 +90,26 @@
     margin-top: 10px;
 }
 
-.favorite,
-.remove {
-    font-size: 24px;
-    cursor: pointer;
-    color: black;
-    text-decoration: none;
-    line-height: 1;
+.favorite {
     display: inline-block;
-    border: none;
+    margin-top: 10px;
+    font-size: 20px;
+    color: black;
+    cursor: pointer;
+    background-color: #fff;
+    border: 2px solid black;
+    border-radius: 8px;
+    padding: 6px 12px;
+    text-decoration: none;
+    transition: background-color 0.2s ease, color 0.2s ease;
 }
 
 .favorite:hover {
-    color: red;
+    background-color: red;
+    color: white;
+    text-decoration: none;
 }
 
-.remove:hover {
-    color: darkred;
-}
 
 #favoriteMovies {
     display: flex;
@@ -152,5 +163,3 @@
     background-color: #c00;
     color: #fff;
 }
-
-
