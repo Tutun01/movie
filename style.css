@@ -1,7 +1,9 @@
 * {
     margin: 0;
     padding: 0;
+
 }
+
 #banner-container {
     background-image: url("cinema-equipment-table.jpg");
     background-size: cover;
@@ -162,4 +164,40 @@
 .remove:hover {
     background-color: #c00;
     color: #fff;
+}
+
+#mode {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    margin: 20px;
+    padding: 6px;
+    border-radius: 10px;
+    font-style: italic;
+    color: black;
+    background-color: lightgray;
+    border: outset;
+    z-index: 1000;
+}
+
+.dark-mode {
+    background-color: #2d2d2d;
+    color: white;
+}
+
+.dark-mode h3 {
+    color: #fff;
+}
+
+.dark-mode .icon-wrapper .favorite,
+.dark-mode .icon-wrapper .remove {
+    background-color: gray;
+}
+
+.text-content {
+    margin-top: 12px;
+}
+
+.movie-page {
+    margin: 20px;
 }
