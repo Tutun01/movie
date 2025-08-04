@@ -27,9 +27,9 @@ window.addEventListener("scroll", () => {
 
     const fadeStart = 0;
     const fadeEnd = 300;
-    const opacity = Math.max(1 - (scrollY - fadeStart) / (fadeEnd - fadeStart), 0);
+    const scroll = Math.max(1 - (scrollY - fadeStart) / (fadeEnd - fadeStart), 0);
 
-    banner.style.opacity = opacity;
+    banner.style.opacity = scroll;
 });
 
 function TopMovies(movie) {
@@ -146,3 +146,4 @@ favoriteMovie.addEventListener("click", function(event) {
     event.preventDefault();
     window.location.href = "myFavorite.html";
 });
+
