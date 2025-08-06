@@ -7,6 +7,18 @@ let searchBtn = document.getElementById("searchMovieButton");
 let searchMovie = document.getElementById("displaySearchMovies");
 let favoriteMovie = document.getElementById("favorite");
 
+let filmName = document.getElementById("filmName");
+let commentArea = document.getElementById("comment");
+let submitBtn = document.getElementById("submitBtn");
+let commentList = document.getElementById("comment-list");
+
+window.addEventListener("DOMContentLoaded", () => {
+    let saved = localStorage.getItem("comments");
+    if (saved) {
+        commentList.innerHTML = saved
+    }
+})
+
 const TopMoviesList = [
     "The Godfather",
     "Inception",
@@ -146,4 +158,47 @@ favoriteMovie.addEventListener("click", function(event) {
     event.preventDefault();
     window.location.href = "myFavorite.html";
 });
+
+
+const textarea = document.getElementById("comment");
+const charCount = document.getElementById("charCount");
+
+textarea.addEventListener("input", () => {
+    const currentLength = textarea.value.length;
+    charCount.textContent = `${currentLength}/50`;
+});
+
+submitBtn.addEventListener("click", (event) => {
+    event.preventDefault();
+
+    let name = filmName.value.trim();
+    filmName.value= "";
+
+    let comment = commentArea.value.trim();
+    commentArea.value = "";
+
+    let ratingStars = document.querySelector('input[name="stars"]:checked');
+    let rating;
+    if (ratingStars) {
+        rating = ratingStars.value;
+        ratingStars.checked = false;
+    }
+
+    if (!name || !comment || !rating) {
+        alert("Enter all information.");
+        return;
+    }
+
+    let newComment = document.createElement("li");
+    newComment.innerHTML = `
+    <div class="film-title">🎬 ${name}</div>
+    <div class="rating">⭐ Rating: ${rating}</div>
+    <div class="comment-text">${comment}</div>
+`;
+    commentList.appendChild(newComment);
+
+    let allComments = commentList.innerHTML;
+    localStorage.setItem("comments", allComments);
+
+})
 
