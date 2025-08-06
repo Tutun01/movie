@@ -4,7 +4,7 @@
 
 }
 
-.favorite-movie {
+.favorite-movie, #comment-area {
     margin: 20px;
 }
 
@@ -209,4 +209,140 @@
 .dark-mode .movie-card,
 .dark-mode .remove {
     background-color: #777777 !important;
+}
+
+#comment {
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+#submitBtn {
+    width: 100px;
+    padding: 8px;
+    margin-top: 10px;
+    border-radius: 10px;
+    border: none;
+}
+.textarea-wrapper {
+    position: relative;
+    display: inline-block;
+}
+
+.textarea-wrapper {
+    position: relative;
+    display: inline-block;
+}
+
+#comment {
+    box-sizing: border-box;
+    padding-bottom: 20px;
+}
+
+#charCount {
+    position: absolute;
+    bottom: 15px;
+    right: 12px;
+    font-size: 12px;
+    color: gray;
+    pointer-events: none;
+    opacity: 0.7;
+}
+
+
+.star-rating {
+    display: flex;
+    align-items: center;
+    width: 10%;
+    flex-direction: row-reverse;
+    justify-content: space-between;
+    margin: 0 ;
+    position: relative;
+}
+.star-rating input {
+    display: none;
+}
+.star-rating > label {
+    width: 30px;
+    height: 30px;
+    font-size: 30px;
+    transition: 0.2s ease;
+    color: orange;
+}
+.star-rating label:hover {
+    color: #ff69b4;
+    transition: 0.2s ease;
+}
+.star-rating label:active::before {
+    transform:scale(1.1);
+}
+
+.star-rating label::before {
+    content: '\2606';
+    position: absolute;
+    top: 0;
+    line-height: 26px;
+}
+.star-rating input:checked ~ label:before {
+    content:'\2605';
+}
+
+@-moz-document url-prefix() {
+    .star-rating input:checked ~ label:before {
+        font-size: 36px;
+        line-height: 21px;
+    }
+}
+
+#comment-list {
+    list-style: none;
+    padding: 0;
+    margin-top: 30px;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+#comment-list li {
+    background-color: #f1f8e9;
+    border: 1px solid #c5e1a5;
+    border-radius: 15px;
+    padding: 15px 20px;
+    font-family: Arial, sans-serif;
+    color: #333;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+#comment-list li::before {
+    content: "";
+    position: absolute;
+    bottom: -10px;
+    left: 30px;
+    width: 0;
+    height: 0;
+    border: 10px solid transparent;
+    border-top-color: #f1f8e9;
+}
+
+#comment-list li .film-title {
+    font-size: 1.2em;
+    font-weight: bold;
+    color: #33691e;
+}
+
+#comment-list li .rating {
+    color: #f9a825;
+    font-size: 1em;
+}
+
+#comment-list li .comment-text {
+    font-size: 0.95em;
+    color: #555;
+    line-height: 1.4;
 }
