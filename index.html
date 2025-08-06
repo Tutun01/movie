@@ -4,6 +4,7 @@
         <meta charset="UTF-8">
         <title>Movie</title>
         <link rel="stylesheet" href="style.css">
+
     </head>
     <body>
 
@@ -21,6 +22,34 @@
             <div id="displaySearchMovies"></div>
         </form>
 
+        <form id="comment-area">
+            <input id="filmName" type="text" placeholder="Enter film name..."> </br>
+            <div class="textarea-wrapper">
+                <textarea id="comment" rows="4" cols="50" placeholder="Enter comment..." maxlength="50"></textarea>
+                <span id="charCount">0/50</span>
+            </div><br>
+
+            <div class="star-rating id=star">
+                <input type="radio" name="stars" id="star-a" value="5"/>
+                <label for="star-a"></label>
+
+                <input type="radio" name="stars" id="star-b" value="4"/>
+                <label for="star-b"></label>
+
+                <input type="radio" name="stars" id="star-c" value="3"/>
+                <label for="star-c"></label>
+
+                <input type="radio" name="stars" id="star-d" value="2"/>
+                <label for="star-d"></label>
+
+                <input type="radio" name="stars" id="star-e" value="1"/>
+                <label for="star-e"></label>
+            </div>
+
+            <button id="submitBtn" type="submit">Submit!</button>
+        </form>
+
+        <ul id="comment-list"></ul>
         <button id="mode">Dark mode</button>
 
         <script type="module" src="index.js"></script>
